@@ -16,10 +16,6 @@
 # always inherited because Pixel sepolicy must exist in the board phase.
 WITH_GMS ?= true
 
-# Abstruct
-PRODUCT_PACKAGES += \
-    Abstruct
-
 # AOSPA Version.
 $(call inherit-product, vendor/aospa/target/product/version.mk)
 
