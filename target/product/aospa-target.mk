@@ -79,11 +79,9 @@ PRODUCT_PACKAGES += \
     mkfs.exfat
 
 # Dialer
+# The app installs its own privapp allowlist to product/etc/permissions.
 PRODUCT_PACKAGES += \
     Dialer
-
-PRODUCT_COPY_FILES += \
-    packages/apps/Dialer/privapp_whitelist_com.android.dialer-ext.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp_whitelist_com.android.dialer-ext.xml
 
 # Game Space
 PRODUCT_PACKAGES += \
