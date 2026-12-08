@@ -27,6 +27,43 @@ $(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 # Custom certificate override keys.
 $(call inherit-product, vendor/mine/keys/keys.mk)
 
+# Debloat optional GApps. Chrome, WebView, GMS, Play Store, the default
+# dialer/contacts/messages/keyboard and accessibility/TTS apps are kept.
+PRODUCT_PACKAGES := $(filter-out \
+    YouTube \
+    Maps \
+    Gmail2 \
+    Drive \
+    Photos \
+    CalendarGoogle \
+    DeskClockGoogle \
+    CalculatorGoogle \
+    FilesGoogle \
+    Velvet \
+    GoogleLocationHistory \
+    MarkupGoogle \
+    WeatherPixelPrebuilt \
+    AndroidAutoStub \
+    CrossDeviceServices \
+    FamilyLinkParentalControls \
+    GWP \
+    PersonalSafety \
+    Turbo \
+    Wellbeing \
+    TagGoogle \
+    GooglePrintRecommendationService \
+    GoogleFeedback \
+    Flipendo \
+    SystemUIClocks-BigNum \
+    SystemUIClocks-Calligraphy \
+    SystemUIClocks-Flex \
+    SystemUIClocks-Growth \
+    SystemUIClocks-Inflate \
+    SystemUIClocks-Metro \
+    SystemUIClocks-NumOverlap \
+    SystemUIClocks-Weather \
+    ,$(PRODUCT_PACKAGES))
+
 PRODUCT_NAME := aospa_alioth
 PRODUCT_BRAND := POCO
 PRODUCT_DEVICE := alioth
