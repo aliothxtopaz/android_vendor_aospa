@@ -24,6 +24,9 @@ $(call inherit-product, device/xiaomi/alioth/device.mk)
 # Inherit from the AOSPA configuration.
 $(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 
+# Custom certificate override keys.
+$(call inherit-product, vendor/mine/keys/keys.mk)
+
 PRODUCT_NAME := aospa_alioth
 PRODUCT_BRAND := POCO
 PRODUCT_DEVICE := alioth
